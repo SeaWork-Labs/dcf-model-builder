@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六爻 · 起卦</title>
+<style>
+:root{
+  --bg:#14120f; --paper:#1c1916; --paper2:#241f1a;
+  --ink:#e6ddc8; --ink-soft:#a89a80; --line:#3a3229;
+  --vermilion:#b8341e; --vermilion-bright:#d4523a;
+  --bronze:#8a6c3a; --gold:#c9a45c; --jade:#5a8a6a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+body{
+  font-family:"STKaiti","KaiTi","PingFang SC","Hiragino Sans GB",serif;
+  line-height:1.85;
+  background-image:
+    repeating-linear-gradient(90deg,transparent 0 42px,rgba(230,221,200,.018) 42px 43px),
+    radial-gradient(circle at 26% 16%,rgba(184,52,30,.07),transparent 52%),
+    linear-gradient(180deg,#14120f 0%,#0e0c09 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+}
+.wrap{max-width:760px;margin:0 auto;padding:52px 22px 72px}
+
+header{text-align:center;margin-bottom:44px}
+header .glyph{font-size:22px;letter-spacing:26px;color:var(--bronze);margin-bottom:14px}
+header h1{font-size:30px;letter-spacing:14px;margin:0 0 10px;font-weight:500;color:var(--ink)}
+header .sub{font-size:12px;letter-spacing:5px;color:var(--ink-soft)}
+header .rule{width:88px;height:1px;background:var(--vermilion);margin:22px auto 0;opacity:.7}
+
+/* 问题 */
+.ask{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--vermilion);
+  padding:18px 20px;margin-bottom:30px}
+.ask label{display:block;font-size:11px;letter-spacing:4px;color:var(--ink-soft);margin-bottom:8px}
+.ask input{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);
+  color:var(--ink);font-family:inherit;font-size:16px;padding:6px 0;outline:none}
+.ask input:focus{border-bottom-color:var(--vermilion)}
+.ask .hint{font-size:11px;color:var(--ink-soft);margin-top:8px;letter-spacing:1px}
+
+/* 爻盘 */
+.board{display:grid;gap:8px;margin-bottom:26px}
+.slot{display:grid;grid-template-columns:64px 1fr 78px;align-items:center;gap:10px;
+  background:var(--paper);border:1px solid var(--line);padding:10px 14px;min-height:52px;
+  transition:border-color .3s,background .3s}
+.slot.on{border-color:var(--bronze);background:var(--paper2)}
+.slot.moving{border-color:var(--vermilion)}
+.slot .pos{font-size:11px;letter-spacing:3px;color:var(--ink-soft)}
+.slot .lines{display:flex;flex-direction:column;gap:5px}
+.bar{height:7px;background:var(--ink);border-radius:1px;opacity:.92}
+.bar.yang{width:132px}
+.bar.yin{width:56px;box-shadow:76px 0 0 var(--ink)}
+.slot.moving .bar{background:var(--vermilion-bright)}
+.slot.moving .bar.yin{box-shadow:76px 0 0 var(--vermilion-bright)}
+.slot .mark{font-size:12px;letter-spacing:2px;color:var(--ink-soft);text-align:right}
+.slot.moving .mark{color:var(--vermilion-bright)}
+.ghost{height:7px;width:132px;background:transparent;border-top:1px dashed var(--line)}
+
+/* 铜钱与按钮 */
+.toss{display:flex;align-items:center;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.coins{display:flex;gap:12px}
+.coin{width:44px;height:44px;border-radius:50%;border:1px solid var(--bronze);
+  display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--bronze);
+  background:radial-gradient(circle at 34% 30%,rgba(201,164,92,.14),transparent 62%);
+  transition:transform .28s ease,border-color .28s}
+.coin.roll{animation:spin .32s ease}
+@keyframes spin{0%{transform:rotateY(0)}100%{transform:rotateY(360deg)}}
+button{font-family:inherit;font-size:14px;letter-spacing:4px;padding:10px 26px;cursor:pointer;
+  background:transparent;color:var(--ink);border:1px solid var(--bronze);transition:.25s}
+button:hover:not(:disabled){background:rgba(201,164,92,.1);border-color:var(--gold)}
+button:disabled{opacity:.35;cursor:not-allowed}
+button.primary{border-color:var(--vermilion);color:#f0d9c8}
+button.primary:hover:not(:disabled){background:rgba(184,52,30,.14)}
+
+/* 结果 */
+.result{display:none;margin-top:8px}
+.result.show{display:block}
+.verdict{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;
+  background:var(--paper);border:1px solid var(--line);padding:22px;margin-bottom:18px}
+.verdict .side{text-align:center}
+.verdict .cap{font-size:11px;letter-spacing:3px;color:var(--ink-soft);margin-bottom:6px}
+.verdict .name{font-size:20px;letter-spacing:4px}
+.verdict .arrow{color:var(--vermilion);font-size:16px}
+.verdict .side.change .name{color:var(--vermilion-bright)}
+
+.ticket{background:var(--paper);border:1px dashed var(--line);padding:16px 18px;margin-bottom:18px}
+.ticket .cap{font-size:11px;letter-spacing:3px;color:var(--ink-soft);margin-bottom:10px}
+.ticket textarea{width:100%;min-height:104px;background:#0f0d0b;border:1px solid var(--line);
+  color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;
+  line-height:1.7;padding:10px;resize:vertical;outline:none}
+.ticket .row{display:flex;gap:10px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.ticket .tip{font-size:11px;color:var(--ink-soft)}
+
+footer{margin-top:44px;padding:14px 18px;border:1px dashed var(--vermilion);
+  font-size:11.5px;color:var(--ink-soft);line-height:1.9;border-radius:2px}
+footer .seal{color:var(--vermilion);letter-spacing:4px}
+
+@media (max-width:720px){
+  .wrap{padding:32px 14px 48px}
+  header h1{font-size:22px;letter-spacing:9px}
+  header .glyph{letter-spacing:16px}
+  .slot{grid-template-columns:52px 1fr 60px;padding:9px 10px}
+  .bar.yang{width:96px}
+  .bar.yin{width:40px;box-shadow:56px 0 0 var(--ink)}
+  .slot.moving .bar.yin{box-shadow:56px 0 0 var(--vermilion-bright)}
+  .verdict{grid-template-columns:1fr;gap:10px;text-align:center}
+  .verdict .arrow{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="glyph">☰ ☱ ☲ ☳</div>
+    <h1>六 爻 起 卦</h1>
+    <div class="sub">Casting · 三枚铜钱 · 自下而上六爻</div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="ask">
+    <label>所 占 之 事</label>
+    <input id="question" type="text" maxlength="60" placeholder="一句话写清楚要问什么">
+    <div class="hint">问得具体，解得才具体。一事一卦，不要一卦多问。</div>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <div class="toss">
+    <div class="coins" id="coins">
+      <div class="coin">乾</div><div class="coin">乾</div><div class="coin">乾</div>
+    </div>
+    <button id="tossBtn" class="primary">摇 一 爻</button>
+    <button id="resetBtn" disabled>重 起</button>
+  </div>
+
+  <div class="result" id="result">
+    <div class="verdict">
+      <div class="side"><div class="cap">本 卦</div><div class="name" id="originName">—</div></div>
+      <div class="arrow">→</div>
+      <div class="side change"><div class="cap">变 卦</div><div class="name" id="changedName">—</div></div>
+    </div>
+    <div class="ticket">
+      <div class="cap">起 卦 凭 证</div>
+      <textarea id="ticket" readonly></textarea>
+      <div class="row">
+        <button id="copyBtn">复 制</button>
+        <span class="tip">把这段凭证交给助手，装卦与断卦由引擎完成。页面本身不装卦。</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span class="seal">六爻</span>　本页只负责起卦：摇出六爻老少、给出卦名与可复现的凭证。
+    装卦、纳甲、六亲、世应、旺衰一律由 <code>hexagram_najia.py</code> 计算，页面不重复实现，以免两套算法漂移。
+    内容供文化参考与娱乐，不是科学结论，不构成医疗、法律或投资依据。
+  </footer>
+
+</div>
+
+<script>
+/* 64 卦名表：由 data/gua64_atlas.json 构建期注入，校验脚本会比对是否漂移 */
+const GUA = {"111111":"乾为天","011111":"天风姤","001111":"天山遁","000111":"天地否","000011":"风地观","000001":"山地剥","000101":"火地晋","111101":"火天大有","110110":"兑为泽","010110":"泽水困","000110":"泽地萃","001110":"泽山咸","001010":"水山蹇","001000":"地山谦","001100":"雷山小过","110100":"泽雷归妹","101101":"离为火","001101":"火山旅","011101":"火风鼎","010101":"火水未济","010001":"山水蒙","010011":"风水涣","010111":"天水讼","101111":"天火同人","100100":"震为雷","000100":"雷地豫","010100":"雷水解","011100":"雷风恒","011000":"地风升","011010":"水风井","011110":"泽风大过","100110":"泽雷随","011011":"巽为风","111011":"风天小畜","101011":"风火家人","100011":"风雷益","100111":"天雷无妄","100101":"火雷噬嗑","100001":"山雷颐","011001":"山风蛊","010010":"坎为水","110010":"水泽节","100010":"水雷屯","101010":"水火既济","101110":"泽火革","101100":"雷火丰","101000":"地火明夷","010000":"水地比","001001":"艮为山","101001":"山火贲","111001":"山天大畜","110001":"山泽损","110101":"火泽睽","110111":"天泽履","110011":"风泽中孚","001011":"风山渐","000000":"坤为地","100000":"地雷复","110000":"地泽临","111000":"地天泰","111100":"雷天大壮","111110":"泽天夬","111010":"水天需","000010":"水地比"};
+
+const POS = ["初爻","二爻","三爻","四爻","五爻","上爻"];
+const order = [];           // 由下而上累积的爻值
+let tossing = false;
+
+const board = document.getElementById('board');
+const tossBtn = document.getElementById('tossBtn');
+const resetBtn = document.getElementById('resetBtn');
+const result = document.getElementById('result');
+
+function buildBoard(){
+  board.innerHTML = '';
+  for (let i = 5; i >= 0; i--){
+    const row = document.createElement('div');
+    row.className = 'slot';
+    row.id = 'slot' + i;
+    row.innerHTML = '<div class="pos">' + POS[i] + '</div>' +
+      '<div class="lines"><div class="ghost"></div></div>' +
+      '<div class="mark">待摇</div>';
+    board.appendChild(row);
+  }
+}
+
+function renderSlot(index, value){
+  const row = document.getElementById('slot' + index);
+  const yang = (value === 7 || value === 9);
+  const moving = (value === 6 || value === 9);
+  row.className = 'slot on' + (moving ? ' moving' : '');
+  row.querySelector('.lines').innerHTML =
+    '<div class="bar ' + (yang ? 'yang' : 'yin') + '"></div>';
+  row.querySelector('.mark').textContent =
+    moving ? (value === 9 ? '老阳 ○' : '老阴 ×') : (value === 7 ? '少阳' : '少阴');
+}
+
+function randomCoin(){
+  const buf = new Uint8Array(1);
+  crypto.getRandomValues(buf);
+  return buf[0] % 2 === 0 ? 2 : 3;
+}
+
+function toss(){
+  if (tossing || order.length >= 6) return;
+  tossing = true;
+  tossBtn.disabled = true;
+
+  const coins = document.querySelectorAll('.coin');
+  coins.forEach(function(coin){ coin.classList.add('roll'); });
+
+  setTimeout(function(){
+    const values = [randomCoin(), randomCoin(), randomCoin()];
+    coins.forEach(function(coin, i){
+      coin.classList.remove('roll');
+      coin.textContent = values[i] === 3 ? '阳' : '阴';
+      coin.style.borderColor = values[i] === 3 ? 'var(--gold)' : 'var(--line)';
+    });
+    const total = values.reduce(function(a, b){ return a + b; }, 0);
+    const at = order.length;
+    order.push(total);
+    renderSlot(at, total);
+    tossing = false;
+    if (order.length < 6){
+      tossBtn.disabled = false;
+      tossBtn.textContent = '摇 第 ' + (order.length + 1) + ' 爻';
+    } else {
+      finish();
+    }
+  }, 330);
+}
+
+function codeOf(values, changed){
+  let code = '';
+  for (let i = 0; i < 6; i++){
+    const v = values[i];
+    let yang = (v === 7 || v === 9);
+    if (changed){
+      if (v === 6) yang = true;
+      if (v === 9) yang = false;
+    }
+    code += yang ? '1' : '0';
+  }
+  return code;
+}
+
+function finish(){
+  const originCode = codeOf(order, false);
+  const changedCode = codeOf(order, true);
+  document.getElementById('originName').textContent = GUA[originCode] || '未知卦';
+  const changedSide = document.querySelector('.verdict .side.change');
+  if (changedCode === originCode){
+    document.getElementById('changedName').textContent = '无（六爻安静）';
+    changedSide.querySelector('.name').style.color = 'var(--ink-soft)';
+    document.querySelector('.verdict .arrow').style.opacity = '.3';
+  } else {
+    document.getElementById('changedName').textContent = GUA[changedCode] || '未知卦';
+  }
+
+  const now = new Date();
+  const pad = function(n){ return String(n).padStart(2, '0'); };
+  const at = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) +
+             ' ' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+  const seed = Array.from(crypto.getRandomValues(new Uint8Array(4)))
+    .map(function(b){ return b.toString(16).padStart(2, '0'); }).join('');
+
+  const payload = {
+    lines: order.slice(),
+    at: at,
+    origin: document.getElementById('originName').textContent,
+    question: document.getElementById('question').value.trim(),
+    seed: seed,
+    note: '把 lines 与 at 交给 hexagram_najia.py 装卦断卦'
+  };
+  document.getElementById('ticket').value = JSON.stringify(payload, null, 2);
+  result.classList.add('show');
+  tossBtn.disabled = true;
+  tossBtn.textContent = '六 爻 已 定';
+  resetBtn.disabled = false;
+}
+
+function reset(){
+  order.length = 0;
+  result.classList.remove('show');
+  tossBtn.disabled = false;
+  tossBtn.textContent = '摇 一 爻';
+  resetBtn.disabled = true;
+  document.querySelectorAll('.coin').forEach(function(coin){
+    coin.textContent = '乾';
+    coin.style.borderColor = 'var(--bronze)';
+  });
+  buildBoard();
+}
+
+tossBtn.addEventListener('click', toss);
+resetBtn.addEventListener('click', reset);
+document.getElementById('copyBtn').addEventListener('click', function(){
+  const area = document.getElementById('ticket');
+  area.select();
+  document.execCommand('copy');
+  this.textContent = '已 复 制';
+  const btn = this;
+  setTimeout(function(){ btn.textContent = '复 制'; }, 1400);
+});
+
+buildBoard();
+</script>
+</body>
+</html>

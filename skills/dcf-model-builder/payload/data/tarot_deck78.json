@@ -1,0 +1,1671 @@
+{
+ "schema": "fm-tarot/1",
+ "position": "塔罗 78 张牌义表：22 张大阿卡纳 + 4 花色 × 14 张小阿卡纳。",
+ "source_note": "牌义文本为自撰关键词组合，参考通行牌义体系，不抄任何手册原文。塔罗为随机取样系统，无确定性计算层。",
+ "orientation_rule": "逆位由 seed 派生，约半数；同一 seed 必复现同一牌阵与正逆位。",
+ "cards": [
+  {
+   "id": "M00",
+   "arcana": "major",
+   "number": 0,
+   "name_zh": "愚者",
+   "name_en": "The Fool",
+   "upright": [
+    "开始",
+    "自由",
+    "冒险"
+   ],
+   "reversed": [
+    "鲁莽",
+    "逃避",
+    "没有计划"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M01",
+   "arcana": "major",
+   "number": 1,
+   "name_zh": "魔术师",
+   "name_en": "The Magician",
+   "upright": [
+    "创造",
+    "技艺",
+    "主动"
+   ],
+   "reversed": [
+    "操纵",
+    "空谈",
+    "资源错用"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M02",
+   "arcana": "major",
+   "number": 2,
+   "name_zh": "女祭司",
+   "name_en": "The High Priestess",
+   "upright": [
+    "直觉",
+    "内省",
+    "等待"
+   ],
+   "reversed": [
+    "疏离",
+    "隐瞒",
+    "直觉被压"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M03",
+   "arcana": "major",
+   "number": 3,
+   "name_zh": "皇后",
+   "name_en": "The Empress",
+   "upright": [
+    "丰盛",
+    "滋养",
+    "创造"
+   ],
+   "reversed": [
+    "依赖",
+    "过度付出",
+    "停滞"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M04",
+   "arcana": "major",
+   "number": 4,
+   "name_zh": "皇帝",
+   "name_en": "The Emperor",
+   "upright": [
+    "秩序",
+    "权威",
+    "结构"
+   ],
+   "reversed": [
+    "僵化",
+    "控制",
+    "失序"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M05",
+   "arcana": "major",
+   "number": 5,
+   "name_zh": "教皇",
+   "name_en": "The Hierophant",
+   "upright": [
+    "传承",
+    "规范",
+    "指导"
+   ],
+   "reversed": [
+    "教条",
+    "形式化",
+    "盲从"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M06",
+   "arcana": "major",
+   "number": 6,
+   "name_zh": "恋人",
+   "name_en": "The Lovers",
+   "upright": [
+    "选择",
+    "结合",
+    "价值"
+   ],
+   "reversed": [
+    "摇摆",
+    "诱惑",
+    "价值冲突"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M07",
+   "arcana": "major",
+   "number": 7,
+   "name_zh": "战车",
+   "name_en": "The Chariot",
+   "upright": [
+    "推进",
+    "意志",
+    "掌控"
+   ],
+   "reversed": [
+    "失控",
+    "方向散",
+    "强撑"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M08",
+   "arcana": "major",
+   "number": 8,
+   "name_zh": "力量",
+   "name_en": "Strength",
+   "upright": [
+    "柔克",
+    "耐心",
+    "勇气"
+   ],
+   "reversed": [
+    "压抑",
+    "自我怀疑",
+    "硬碰"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M09",
+   "arcana": "major",
+   "number": 9,
+   "name_zh": "隐士",
+   "name_en": "The Hermit",
+   "upright": [
+    "独处",
+    "求索",
+    "内省"
+   ],
+   "reversed": [
+    "封闭",
+    "逃避",
+    "过度思虑"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M10",
+   "arcana": "major",
+   "number": 10,
+   "name_zh": "命运之轮",
+   "name_en": "Wheel of Fortune",
+   "upright": [
+    "转机",
+    "周期",
+    "顺势"
+   ],
+   "reversed": [
+    "逆转",
+    "被动",
+    "重复老路"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M11",
+   "arcana": "major",
+   "number": 11,
+   "name_zh": "正义",
+   "name_en": "Justice",
+   "upright": [
+    "权衡",
+    "因果",
+    "边界"
+   ],
+   "reversed": [
+    "偏颇",
+    "逃避责任",
+    "失衡"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M12",
+   "arcana": "major",
+   "number": 12,
+   "name_zh": "倒吊人",
+   "name_en": "The Hanged Man",
+   "upright": [
+    "暂停",
+    "换视角",
+    "让渡"
+   ],
+   "reversed": [
+    "拖延",
+    "无谓牺牲",
+    "僵持"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M13",
+   "arcana": "major",
+   "number": 13,
+   "name_zh": "死神",
+   "name_en": "Death",
+   "upright": [
+    "结束",
+    "转化",
+    "断舍"
+   ],
+   "reversed": [
+    "抗拒",
+    "拖延告别",
+    "停滞"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M14",
+   "arcana": "major",
+   "number": 14,
+   "name_zh": "节制",
+   "name_en": "Temperance",
+   "upright": [
+    "调和",
+    "节奏",
+    "整合"
+   ],
+   "reversed": [
+    "失衡",
+    "过量",
+    "急躁"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M15",
+   "arcana": "major",
+   "number": 15,
+   "name_zh": "恶魔",
+   "name_en": "The Devil",
+   "upright": [
+    "绑定",
+    "欲望",
+    "惯性"
+   ],
+   "reversed": [
+    "松绑",
+    "看清代价",
+    "脱离"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M16",
+   "arcana": "major",
+   "number": 16,
+   "name_zh": "塔",
+   "name_en": "The Tower",
+   "upright": [
+    "崩塌",
+    "揭露",
+    "突变"
+   ],
+   "reversed": [
+    "延迟崩塌",
+    "勉强维持",
+    "余震"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M17",
+   "arcana": "major",
+   "number": 17,
+   "name_zh": "星星",
+   "name_en": "The Star",
+   "upright": [
+    "希望",
+    "疗愈",
+    "远景"
+   ],
+   "reversed": [
+    "失望",
+    "空想",
+    "信心缺"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M18",
+   "arcana": "major",
+   "number": 18,
+   "name_zh": "月亮",
+   "name_en": "The Moon",
+   "upright": [
+    "模糊",
+    "潜意识",
+    "不安"
+   ],
+   "reversed": [
+    "澄清",
+    "自欺被破",
+    "迷雾散"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M19",
+   "arcana": "major",
+   "number": 19,
+   "name_zh": "太阳",
+   "name_en": "The Sun",
+   "upright": [
+    "明朗",
+    "成就",
+    "活力"
+   ],
+   "reversed": [
+    "短暂受阻",
+    "透支",
+    "过度乐观"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M20",
+   "arcana": "major",
+   "number": 20,
+   "name_zh": "审判",
+   "name_en": "Judgement",
+   "upright": [
+    "召唤",
+    "复盘",
+    "决断"
+   ],
+   "reversed": [
+    "迟疑",
+    "回避检讨",
+    "旧账"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "M21",
+   "arcana": "major",
+   "number": 21,
+   "name_zh": "世界",
+   "name_en": "The World",
+   "upright": [
+    "完成",
+    "成形",
+    "收束"
+   ],
+   "reversed": [
+    "未竟",
+    "差一步",
+    "不肯收尾"
+   ],
+   "theme": "大阿卡纳"
+  },
+  {
+   "id": "wands_A",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "一",
+   "rank_index": 1,
+   "name_zh": "权杖一",
+   "name_en": "Ace of Wands",
+   "upright": [
+    "起点",
+    "火种",
+    "机会"
+   ],
+   "reversed": [
+    "鲁莽",
+    "迟疑",
+    "空转"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_2",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "二",
+   "rank_index": 2,
+   "name_zh": "权杖二",
+   "name_en": "Two of Wands",
+   "upright": [
+    "规划",
+    "取舍",
+    "远望"
+   ],
+   "reversed": [
+    "犹豫",
+    "目标散",
+    "不敢选"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_3",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "三",
+   "rank_index": 3,
+   "name_zh": "权杖三",
+   "name_en": "Three of Wands",
+   "upright": [
+    "展开",
+    "等回报",
+    "视野"
+   ],
+   "reversed": [
+    "延误",
+    "格局小",
+    "短视"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_4",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "四",
+   "rank_index": 4,
+   "name_zh": "权杖四",
+   "name_en": "Four of Wands",
+   "upright": [
+    "稳定",
+    "庆祝",
+    "扎根"
+   ],
+   "reversed": [
+    "表面安稳",
+    "松懈",
+    "根基虚"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_5",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "五",
+   "rank_index": 5,
+   "name_zh": "权杖五",
+   "name_en": "Five of Wands",
+   "upright": [
+    "竞争",
+    "摩擦",
+    "混战"
+   ],
+   "reversed": [
+    "内耗",
+    "避开冲突",
+    "无序"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_6",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "六",
+   "rank_index": 6,
+   "name_zh": "权杖六",
+   "name_en": "Six of Wands",
+   "upright": [
+    "认可",
+    "进展",
+    "凯旋"
+   ],
+   "reversed": [
+    "名不副实",
+    "回落",
+    "依赖赞许"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_7",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "七",
+   "rank_index": 7,
+   "name_zh": "权杖七",
+   "name_en": "Seven of Wands",
+   "upright": [
+    "防守",
+    "坚持",
+    "立场"
+   ],
+   "reversed": [
+    "疲于应付",
+    "退让",
+    "孤立"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_8",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "八",
+   "rank_index": 8,
+   "name_zh": "权杖八",
+   "name_en": "Eight of Wands",
+   "upright": [
+    "加速",
+    "消息",
+    "推进"
+   ],
+   "reversed": [
+    "迟滞",
+    "信息乱",
+    "欲速不达"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_9",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "九",
+   "rank_index": 9,
+   "name_zh": "权杖九",
+   "name_en": "Nine of Wands",
+   "upright": [
+    "戒备",
+    "韧性",
+    "边界"
+   ],
+   "reversed": [
+    "多疑",
+    "耗尽",
+    "过度防御"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_10",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "十",
+   "rank_index": 10,
+   "name_zh": "权杖十",
+   "name_en": "Ten of Wands",
+   "upright": [
+    "重担",
+    "收尾",
+    "责任"
+   ],
+   "reversed": [
+    "压垮",
+    "放手",
+    "不肯卸"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_P",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "侍从",
+   "rank_index": 11,
+   "name_zh": "权杖侍从",
+   "name_en": "Page of Wands",
+   "upright": [
+    "尝试",
+    "好奇",
+    "学徒"
+   ],
+   "reversed": [
+    "三分钟热度",
+    "幼稚",
+    "起步难"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_N",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "骑士",
+   "rank_index": 12,
+   "name_zh": "权杖骑士",
+   "name_en": "Knight of Wands",
+   "upright": [
+    "冲劲",
+    "出发",
+    "行动"
+   ],
+   "reversed": [
+    "莽撞",
+    "反复",
+    "半途"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_Q",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "王后",
+   "rank_index": 13,
+   "name_zh": "权杖王后",
+   "name_en": "Queen of Wands",
+   "upright": [
+    "热忱",
+    "自信",
+    "感染力"
+   ],
+   "reversed": [
+    "情绪化",
+    "掌控欲",
+    "烧尽"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "wands_K",
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_zh": "权杖",
+   "element": "火",
+   "rank": "国王",
+   "rank_index": 14,
+   "name_zh": "权杖国王",
+   "name_en": "King of Wands",
+   "upright": [
+    "决断",
+    "领导",
+    "开创"
+   ],
+   "reversed": [
+    "独断",
+    "急躁",
+    "强推"
+   ],
+   "theme": "行动/热情/事业"
+  },
+  {
+   "id": "cups_A",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "一",
+   "rank_index": 1,
+   "name_zh": "圣杯一",
+   "name_en": "Ace of Cups",
+   "upright": [
+    "新情",
+    "流动",
+    "敞开"
+   ],
+   "reversed": [
+    "堵塞",
+    "压抑",
+    "不敢投入"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_2",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "二",
+   "rank_index": 2,
+   "name_zh": "圣杯二",
+   "name_en": "Two of Cups",
+   "upright": [
+    "联结",
+    "互许",
+    "对等"
+   ],
+   "reversed": [
+    "失衡",
+    "误解",
+    "貌合"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_3",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "三",
+   "rank_index": 3,
+   "name_zh": "圣杯三",
+   "name_en": "Three of Cups",
+   "upright": [
+    "共庆",
+    "友情",
+    "圈子"
+   ],
+   "reversed": [
+    "喧闹空",
+    "排斥",
+    "三角"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_4",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "四",
+   "rank_index": 4,
+   "name_zh": "圣杯四",
+   "name_en": "Four of Cups",
+   "upright": [
+    "倦怠",
+    "内转",
+    "视而不见"
+   ],
+   "reversed": [
+    "醒来",
+    "接受",
+    "错过太久"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_5",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "五",
+   "rank_index": 5,
+   "name_zh": "圣杯五",
+   "name_en": "Five of Cups",
+   "upright": [
+    "失落",
+    "遗憾",
+    "哀悼"
+   ],
+   "reversed": [
+    "走出",
+    "接受",
+    "仍回望"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_6",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "六",
+   "rank_index": 6,
+   "name_zh": "圣杯六",
+   "name_en": "Six of Cups",
+   "upright": [
+    "旧情",
+    "回忆",
+    "纯粹"
+   ],
+   "reversed": [
+    "沉溺过去",
+    "美化的记忆",
+    "不肯往前"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_7",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "七",
+   "rank_index": 7,
+   "name_zh": "圣杯七",
+   "name_en": "Seven of Cups",
+   "upright": [
+    "幻象",
+    "选项多",
+    "诱惑"
+   ],
+   "reversed": [
+    "看清",
+    "收敛",
+    "避虚"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_8",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "八",
+   "rank_index": 8,
+   "name_zh": "圣杯八",
+   "name_en": "Eight of Cups",
+   "upright": [
+    "离开",
+    "放下",
+    "寻深"
+   ],
+   "reversed": [
+    "走不掉",
+    "犹豫",
+    "回返"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_9",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "九",
+   "rank_index": 9,
+   "name_zh": "圣杯九",
+   "name_en": "Nine of Cups",
+   "upright": [
+    "满足",
+    "愿望",
+    "享受"
+   ],
+   "reversed": [
+    "贪多",
+    "空欢",
+    "不满足"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_10",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "十",
+   "rank_index": 10,
+   "name_zh": "圣杯十",
+   "name_en": "Ten of Cups",
+   "upright": [
+    "圆满",
+    "归属",
+    "和合"
+   ],
+   "reversed": [
+    "表面和",
+    "裂缝",
+    "过度理想"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_P",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "侍从",
+   "rank_index": 11,
+   "name_zh": "圣杯侍从",
+   "name_en": "Page of Cups",
+   "upright": [
+    "心动",
+    "讯息",
+    "直觉"
+   ],
+   "reversed": [
+    "幼稚",
+    "情绪化",
+    "空等"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_N",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "骑士",
+   "rank_index": 12,
+   "name_zh": "圣杯骑士",
+   "name_en": "Knight of Cups",
+   "upright": [
+    "追求",
+    "浪漫",
+    "提议"
+   ],
+   "reversed": [
+    "空诺",
+    "摇摆",
+    "情绪驱动"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_Q",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "王后",
+   "rank_index": 13,
+   "name_zh": "圣杯王后",
+   "name_en": "Queen of Cups",
+   "upright": [
+    "共情",
+    "包容",
+    "深度"
+   ],
+   "reversed": [
+    "界线糊",
+    "情绪淹没",
+    "过度付出"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "cups_K",
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_zh": "圣杯",
+   "element": "水",
+   "rank": "国王",
+   "rank_index": 14,
+   "name_zh": "圣杯国王",
+   "name_en": "King of Cups",
+   "upright": [
+    "稳定",
+    "涵容",
+    "情绪成熟"
+   ],
+   "reversed": [
+    "压抑",
+    "操控",
+    "冷淡"
+   ],
+   "theme": "情感/关系/直觉"
+  },
+  {
+   "id": "swords_A",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "一",
+   "rank_index": 1,
+   "name_zh": "宝剑一",
+   "name_en": "Ace of Swords",
+   "upright": [
+    "清明",
+    "决断",
+    "真相"
+   ],
+   "reversed": [
+    "混乱",
+    "伤人",
+    "判断偏"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_2",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "二",
+   "rank_index": 2,
+   "name_zh": "宝剑二",
+   "name_en": "Two of Swords",
+   "upright": [
+    "僵持",
+    "权衡",
+    "回避"
+   ],
+   "reversed": [
+    "破局",
+    "被迫选",
+    "拖不下"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_3",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "三",
+   "rank_index": 3,
+   "name_zh": "宝剑三",
+   "name_en": "Three of Swords",
+   "upright": [
+    "刺痛",
+    "分离",
+    "伤心"
+   ],
+   "reversed": [
+    "愈合",
+    "钝痛",
+    "不肯说"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_4",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "四",
+   "rank_index": 4,
+   "name_zh": "宝剑四",
+   "name_en": "Four of Swords",
+   "upright": [
+    "休息",
+    "停顿",
+    "恢复"
+   ],
+   "reversed": [
+    "强撑",
+    "无法停",
+    "沉滞"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_5",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "五",
+   "rank_index": 5,
+   "name_zh": "宝剑五",
+   "name_en": "Five of Swords",
+   "upright": [
+    "争执",
+    "胜之不武",
+    "代价"
+   ],
+   "reversed": [
+    "和解",
+    "离场",
+    "反省"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_6",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "六",
+   "rank_index": 6,
+   "name_zh": "宝剑六",
+   "name_en": "Six of Swords",
+   "upright": [
+    "过渡",
+    "离开风浪",
+    "迁移"
+   ],
+   "reversed": [
+    "滞留",
+    "回望",
+    "拖家带口"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_7",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "七",
+   "rank_index": 7,
+   "name_zh": "宝剑七",
+   "name_en": "Seven of Swords",
+   "upright": [
+    "策略",
+    "取巧",
+    "隐匿"
+   ],
+   "reversed": [
+    "被识破",
+    "坦白",
+    "自负"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_8",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "八",
+   "rank_index": 8,
+   "name_zh": "宝剑八",
+   "name_en": "Eight of Swords",
+   "upright": [
+    "自缚",
+    "限制",
+    "看不到出口"
+   ],
+   "reversed": [
+    "松绑",
+    "求助",
+    "看清"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_9",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "九",
+   "rank_index": 9,
+   "name_zh": "宝剑九",
+   "name_en": "Nine of Swords",
+   "upright": [
+    "焦虑",
+    "失眠",
+    "过度思虑"
+   ],
+   "reversed": [
+    "释然",
+    "求援",
+    "仍转圈"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_10",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "十",
+   "rank_index": 10,
+   "name_zh": "宝剑十",
+   "name_en": "Ten of Swords",
+   "upright": [
+    "终局",
+    "触底",
+    "结束"
+   ],
+   "reversed": [
+    "触底反弹",
+    "拖延结束",
+    "余痛"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_P",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "侍从",
+   "rank_index": 11,
+   "name_zh": "宝剑侍从",
+   "name_en": "Page of Swords",
+   "upright": [
+    "观察",
+    "好奇",
+    "消息"
+   ],
+   "reversed": [
+    "口无遮拦",
+    "多疑",
+    "浅"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_N",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "骑士",
+   "rank_index": 12,
+   "name_zh": "宝剑骑士",
+   "name_en": "Knight of Swords",
+   "upright": [
+    "直冲",
+    "快言",
+    "执行"
+   ],
+   "reversed": [
+    "鲁莽",
+    "伤人",
+    "失焦"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_Q",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "王后",
+   "rank_index": 13,
+   "name_zh": "宝剑王后",
+   "name_en": "Queen of Swords",
+   "upright": [
+    "清醒",
+    "独立",
+    "直言"
+   ],
+   "reversed": [
+    "冷苛",
+    "刻薄",
+    "孤立"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "swords_K",
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_zh": "宝剑",
+   "element": "风",
+   "rank": "国王",
+   "rank_index": 14,
+   "name_zh": "宝剑国王",
+   "name_en": "King of Swords",
+   "upright": [
+    "理性",
+    "权威",
+    "判断"
+   ],
+   "reversed": [
+    "武断",
+    "冷硬",
+    "滥用逻辑"
+   ],
+   "theme": "思维/沟通/冲突"
+  },
+  {
+   "id": "pentacles_A",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "一",
+   "rank_index": 1,
+   "name_zh": "星币一",
+   "name_en": "Ace of Pentacles",
+   "upright": [
+    "机会",
+    "资源",
+    "种子"
+   ],
+   "reversed": [
+    "错失",
+    "贪小",
+    "不落地"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_2",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "二",
+   "rank_index": 2,
+   "name_zh": "星币二",
+   "name_en": "Two of Pentacles",
+   "upright": [
+    "平衡",
+    "调度",
+    "多头"
+   ],
+   "reversed": [
+    "失衡",
+    "顾此失彼",
+    "勉强"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_3",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "三",
+   "rank_index": 3,
+   "name_zh": "星币三",
+   "name_en": "Three of Pentacles",
+   "upright": [
+    "协作",
+    "技艺",
+    "打磨"
+   ],
+   "reversed": [
+    "配合差",
+    "凑合",
+    "返工"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_4",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "四",
+   "rank_index": 4,
+   "name_zh": "星币四",
+   "name_en": "Four of Pentacles",
+   "upright": [
+    "守成",
+    "持有",
+    "安全"
+   ],
+   "reversed": [
+    "抓太紧",
+    "吝啬",
+    "僵化"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_5",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "五",
+   "rank_index": 5,
+   "name_zh": "星币五",
+   "name_en": "Five of Pentacles",
+   "upright": [
+    "匮乏",
+    "被排除",
+    "寒冬"
+   ],
+   "reversed": [
+    "转机",
+    "求助",
+    "脱困"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_6",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "六",
+   "rank_index": 6,
+   "name_zh": "星币六",
+   "name_en": "Six of Pentacles",
+   "upright": [
+    "给予",
+    "受助",
+    "流动"
+   ],
+   "reversed": [
+    "不对等",
+    "施舍感",
+    "还不起"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_7",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "七",
+   "rank_index": 7,
+   "name_zh": "星币七",
+   "name_en": "Seven of Pentacles",
+   "upright": [
+    "投入",
+    "等待",
+    "评估"
+   ],
+   "reversed": [
+    "白费",
+    "放弃太早",
+    "怀疑"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_8",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "八",
+   "rank_index": 8,
+   "name_zh": "星币八",
+   "name_en": "Eight of Pentacles",
+   "upright": [
+    "精进",
+    "重复",
+    "手艺"
+   ],
+   "reversed": [
+    "敷衍",
+    "重复无增长",
+    "倦"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_9",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "九",
+   "rank_index": 9,
+   "name_zh": "星币九",
+   "name_en": "Nine of Pentacles",
+   "upright": [
+    "自足",
+    "成果",
+    "品味"
+   ],
+   "reversed": [
+    "空壳",
+    "孤独",
+    "过度享受"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_10",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "十",
+   "rank_index": 10,
+   "name_zh": "星币十",
+   "name_en": "Ten of Pentacles",
+   "upright": [
+    "家业",
+    "长期",
+    "传承"
+   ],
+   "reversed": [
+    "家族压力",
+    "不稳",
+    "只顾体面"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_P",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "侍从",
+   "rank_index": 11,
+   "name_zh": "星币侍从",
+   "name_en": "Page of Pentacles",
+   "upright": [
+    "学习",
+    "起步",
+    "务实"
+   ],
+   "reversed": [
+    "拖延",
+    "眼高手低",
+    "三心"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_N",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "骑士",
+   "rank_index": 12,
+   "name_zh": "星币骑士",
+   "name_en": "Knight of Pentacles",
+   "upright": [
+    "稳步",
+    "守约",
+    "慢而稳"
+   ],
+   "reversed": [
+    "停滞",
+    "死板",
+    "太慢"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_Q",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "王后",
+   "rank_index": 13,
+   "name_zh": "星币王后",
+   "name_en": "Queen of Pentacles",
+   "upright": [
+    "实务",
+    "照料",
+    "丰足"
+   ],
+   "reversed": [
+    "只顾眼前",
+    "控制",
+    "疲惫"
+   ],
+   "theme": "物质/身体/落地"
+  },
+  {
+   "id": "pentacles_K",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_zh": "星币",
+   "element": "土",
+   "rank": "国王",
+   "rank_index": 14,
+   "name_zh": "星币国王",
+   "name_en": "King of Pentacles",
+   "upright": [
+    "成就",
+    "掌资源",
+    "稳"
+   ],
+   "reversed": [
+    "固执",
+    "物化",
+    "守成过头"
+   ],
+   "theme": "物质/身体/落地"
+  }
+ ],
+ "spreads": {
+  "three": {
+   "name": "三张·过去现在未来",
+   "positions": [
+    "过去",
+    "现在",
+    "未来"
+   ]
+  },
+  "cross5": {
+   "name": "五张·十字",
+   "positions": [
+    "现状",
+    "阻碍",
+    "目标",
+    "根基",
+    "走向"
+   ]
+  },
+  "celtic10": {
+   "name": "十张·凯尔特十字",
+   "positions": [
+    "现状",
+    "助力或阻力",
+    "显意识",
+    "潜意识",
+    "过去",
+    "近未来",
+    "自我",
+    "环境",
+    "希望与恐惧",
+    "结果"
+   ]
+  }
+ }
+}

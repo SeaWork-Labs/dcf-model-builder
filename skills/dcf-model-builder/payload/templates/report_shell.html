@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#fbfaf6; --ink:#23211d; --ink-soft:#5a544c;
+  --accent:#a63a2b; --accent2:#8a6f4a; --line:#ddd6c9;
+  --good:#3f6b4a; --warn:#b0762a; --bad:#9c2f28; --seal:#a63a2b;
+  --shadow:rgba(35,33,29,.08);
+}
+/*@TOKENS@*/
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","STSong",serif;
+  line-height:1.75; font-size:15px;
+  background-image:
+    radial-gradient(circle at 18% 8%, var(--shadow), transparent 42%),
+    radial-gradient(circle at 82% 88%, var(--shadow), transparent 46%);
+  background-attachment:fixed;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:48px 24px 64px}
+
+/* ── 封面 ── */
+.cover{border-bottom:2px solid var(--accent);padding-bottom:22px;margin-bottom:36px}
+.cover .kicker{font-size:12px;letter-spacing:6px;color:var(--accent2);text-transform:uppercase}
+.cover h1{
+  font-size:34px;letter-spacing:10px;margin:10px 0 6px;font-weight:600;color:var(--ink);
+}
+.cover .sub{font-size:13px;color:var(--ink-soft);letter-spacing:3px}
+.cover .tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  display:inline-block;padding:2px 10px;border:1px solid var(--line);
+  border-radius:2px;font-size:12px;color:var(--ink-soft);letter-spacing:1px;
+}
+.tag.key{border-color:var(--accent);color:var(--accent)}
+
+/* ── 正文：一句总断 ── */
+.lead{
+  font-size:23px;line-height:1.75;letter-spacing:1px;color:var(--ink);
+  padding:6px 0 22px;border-bottom:1px solid var(--line);margin-bottom:22px;
+  font-weight:500;
+}
+.lead::before{content:"「";color:var(--accent);margin-right:2px}
+.lead::after{content:"」";color:var(--accent);margin-left:2px}
+
+/* ── 盘面摘要：一行标签，不是表格 ── */
+.brief{
+  display:flex;flex-wrap:wrap;gap:10px 26px;margin:0 0 26px;
+  padding:14px 18px;background:var(--paper);border:1px solid var(--line);
+  border-left:3px solid var(--accent2);border-radius:2px;
+}
+.brief-item{font-size:13px;color:var(--ink);letter-spacing:1px}
+.brief-item b{display:block;font-size:11px;font-weight:400;color:var(--ink-soft);letter-spacing:2px;margin-bottom:2px}
+
+/* ── 收尾与说明 ── */
+.closing{
+  margin:34px 0 0;padding:16px 20px;border-left:3px solid var(--accent);
+  background:var(--paper);font-size:15.5px;letter-spacing:1px;line-height:1.8;
+}
+.note{font-size:12px;color:var(--ink-soft);margin:22px 0 0;line-height:1.8}
+.notice{
+  padding:16px 20px;border:1px dashed var(--warn);color:var(--warn);
+  font-size:13.5px;border-radius:2px;
+}
+
+/* ── 技术附录：默认折叠 ── */
+.appendix{margin-top:46px;border-top:1px solid var(--line);padding-top:8px}
+.appendix>summary{
+  cursor:pointer;list-style:none;font-size:12px;letter-spacing:2px;color:var(--ink-soft);
+  padding:10px 0;user-select:none;
+}
+.appendix>summary::-webkit-details-marker{display:none}
+.appendix>summary::before{content:"▸ ";color:var(--accent2)}
+.appendix[open]>summary::before{content:"▾ "}
+.appendix>summary:hover{color:var(--accent2)}
+.appendix section:first-of-type{margin-top:18px}
+
+/* ── 章节 ── */
+section{margin:40px 0}
+h2{
+  font-size:19px;letter-spacing:5px;font-weight:600;margin:0 0 18px;
+  padding-left:12px;border-left:4px solid var(--accent);line-height:1.3;
+}
+h2 .en{font-size:11px;letter-spacing:2px;color:var(--ink-soft);margin-left:10px;font-weight:400}
+h3{font-size:15px;letter-spacing:2px;margin:22px 0 10px;color:var(--ink)}
+p{margin:0 0 12px}
+.muted{color:var(--ink-soft);font-size:13px}
+
+/* ── 盘面事实 ── */
+.panel{
+  background:var(--paper);border:1px solid var(--line);border-radius:3px;
+  padding:20px 22px;box-shadow:0 2px 10px var(--shadow);
+}
+.panel + .panel{margin-top:14px}
+.fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.fact{border-left:2px solid var(--line);padding-left:10px}
+.fact .k{font-size:11px;letter-spacing:2px;color:var(--ink-soft)}
+.fact .v{font-size:16px;letter-spacing:1px}
+
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-size:12px;letter-spacing:2px;color:var(--ink-soft);font-weight:500;border-bottom:1px solid var(--accent2)}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:center;font-variant-numeric:tabular-nums}
+tr.moving td{background:var(--shadow)}
+.glyph{font-size:20px;letter-spacing:2px}
+.shi{color:var(--accent);font-weight:600}
+.small{font-size:12px;color:var(--ink-soft)}
+
+/* ── 九宫格 ── */
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+.cell{
+  background:var(--paper);border:1px solid var(--line);border-radius:2px;
+  padding:10px 8px;min-height:96px;display:flex;flex-direction:column;gap:3px;
+}
+.cell .dir{font-size:11px;color:var(--ink-soft);letter-spacing:2px}
+.cell .main{font-size:15px;letter-spacing:1px}
+.cell .sub{font-size:12px;color:var(--ink-soft)}
+.cell.center{border-color:var(--accent2);border-style:dashed}
+.cell.hot{border-color:var(--bad)}
+.cell.cool{border-color:var(--good)}
+
+/* ── 卡片 ── */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent2);
+  border-radius:2px;padding:14px 16px;
+}
+.card .cap{font-size:11px;letter-spacing:2px;color:var(--ink-soft)}
+.card .ttl{font-size:16px;margin:4px 0 6px;letter-spacing:1px}
+.card .body{font-size:13.5px;color:var(--ink-soft)}
+
+/* ── 规则命中 ── */
+.rules td:first-child{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--accent2);white-space:nowrap}
+.rules .clause{color:var(--ink-soft);font-size:13px}
+.rules .basis{font-size:11px;color:var(--ink-soft);font-family:ui-monospace,Menlo,Consolas,monospace}
+
+/* ── 演绎区 ── */
+.reading{background:var(--paper);border:1px dashed var(--accent2);border-radius:3px;padding:18px 20px}
+.badge{
+  display:inline-block;font-size:11px;letter-spacing:2px;padding:1px 8px;
+  border:1px solid var(--accent2);color:var(--accent2);border-radius:2px;margin-right:8px;
+}
+.reading .item{margin:0 0 10px}
+
+/* ── 动作 ── */
+.acts{counter-reset:act;list-style:none;padding:0;margin:0}
+.acts li{
+  counter-increment:act;position:relative;padding:12px 16px 12px 46px;
+  border:1px solid var(--line);border-radius:2px;margin-bottom:10px;background:var(--paper);
+}
+.acts li::before{
+  content:counter(act,decimal-leading-zero);position:absolute;left:14px;top:12px;
+  font-size:13px;color:var(--accent);letter-spacing:1px;
+}
+.acts .why{display:block;font-size:11px;color:var(--ink-soft);margin-top:4px}
+
+/* ── 口径 ── */
+.meta dl{display:grid;grid-template-columns:120px 1fr;gap:6px 14px;margin:0;font-size:13px}
+.meta dt{color:var(--ink-soft);letter-spacing:1px}
+.meta dd{margin:0}
+
+/* ── 页脚 ── */
+footer{
+  margin-top:56px;padding:14px 18px;border:1px dashed var(--bad);border-radius:3px;
+  font-size:12px;color:var(--ink-soft);line-height:1.8;
+}
+footer .stamp{color:var(--seal);letter-spacing:3px}
+
+/* ── 打印：深色主题一律转浅底，避免打成黑块 ── */
+@media print{
+  body{background:#fff!important;color:#111!important;background-image:none}
+  .panel,.card,.cell,.reading,.acts li{box-shadow:none;background:#fff!important}
+  h2{color:#111}
+  footer{border-color:#bbb}
+}
+
+/* ── 窄屏 ── */
+@media (max-width:720px){
+  .wrap{padding:28px 14px 48px}
+  .cover h1{font-size:24px;letter-spacing:5px}
+  body{font-size:14px}
+  .fact-grid{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+  .grid9{gap:4px}
+  .cell{min-height:80px;padding:8px 6px}
+  th,td{padding:7px 6px;font-size:13px}
+  .meta dl{grid-template-columns:96px 1fr}
+}
+</style>
+</head>
+<body data-theme="{{THEME_ID}}" data-dark="{{IS_DARK}}">
+<div class="wrap">
+
+  <header class="cover">
+    <div class="kicker">{{KICKER}}</div>
+    <h1>{{TITLE}}</h1>
+    <div class="sub">{{SUBTITLE}}</div>
+    <div class="tags">{{TAGS}}</div>
+  </header>
+
+  {{SECTIONS}}
+
+  <footer>
+    <span class="stamp">术数七门</span>
+    　本内容由人工智能按传统规则整理，供文化参考与娱乐，不是科学结论，也不构成医疗、法律、投资或人身安全的决策依据。
+    盘面与规则依据在附录里，可以逐条核对。生成于 {{GENERATED}}。
+  </footer>
+
+</div>
+</body>
+</html>
